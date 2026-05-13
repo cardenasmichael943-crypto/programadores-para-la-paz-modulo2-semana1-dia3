@@ -12,3 +12,5 @@ for (const aviso of avisos) {
   console.log("Categoría:", aviso.categoria)
   console.log("---")
 }
+
+

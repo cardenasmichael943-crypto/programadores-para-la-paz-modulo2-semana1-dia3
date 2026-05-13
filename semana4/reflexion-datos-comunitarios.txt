@@ -1,8 +1,8 @@
 Reflexión sobre datos comunitarios organizados – Módulo 2 Semana 1 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Michael Steven Cardenas Ricaurte
+Fecha: 13 de mayo del 2026 
+Nombre de la rama: michael_cardenas
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,10 @@ En tu respuesta menciona al menos dos de estas ideas:
 - seguimiento
 - cultura de paz
 
-Respuesta:
+Respuesta: es importante que una comunidad organice sus avisos, campañas y propuestas en datos claros y verificables
+ para que sean faciles  de entender a la comunidad, ya que siendo asi la comunidad tendria accseso a estos datos de una
+ forma organizada y con un lenguaje claro,tambien ayuda a que haya transparencia en sus datos para que la comunidad los 
+ entiendan y puedan tambien dar sus puntos de vista y tengan una buena participacion ciudadana. en conclusion una 
+ comunidad necesita tener todos sus datos organizados para sean claros y faciles de consultar ya que esto ayuda a 
+ prevenir la desinformación digital ya que llevando todo organizado podremos evitar difundir un contenido falso o que no
+ tenga un lenguaje claro.

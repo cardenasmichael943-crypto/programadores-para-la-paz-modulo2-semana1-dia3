@@ -13,6 +13,11 @@
       "titulo": "Aviso de reunión comunitaria",
       "mensaje": "La próxima reunión será informada por los canales oficiales de la comunidad.",
       "categoria": "participacion"
+    },
+    {
+      "titulo": "canal digital para la comunidad",
+      "mensaje": "Este canal sera creado con el fin de compartir informacion digital de manera responsable",
+      "categoria": "participacion"
     }
   ]
   
